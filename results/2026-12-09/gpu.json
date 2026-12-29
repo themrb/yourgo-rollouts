@@ -1,0 +1,237 @@
+{
+ "torch": "2.15.0+cu132",
+ "gpu": "NVIDIA GeForce RTX 3080",
+ "gpu_usable": true,
+ "gpu_unusable_reason": "",
+ "device": "cuda",
+ "cpu_encode_positions_per_second_1thread": 361590.0135948813,
+ "layout2a_inputs_identical": true,
+ "net_table_sigmoid_vs_exact": {
+  "largest": 0.0010046958923339844,
+  "mean": 9.388371324803302e-08,
+  "identical_fraction": 0.1180694580078125
+ },
+ "net_true_sigmoid_vs_exact": {
+  "largest": 0.03334975242614746,
+  "mean": 0.0025173858739435673,
+  "identical_fraction": 0.0
+ },
+ "rows": [
+  {
+   "batch": 256,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 660424.1960216311,
+   "with_transfers_milliseconds_per_batch": 0.387629650067538,
+   "compute_only_positions_per_second": 748491.1444535939,
+   "compute_only_milliseconds_per_batch": 0.34202141454443336
+  },
+  {
+   "batch": 256,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 2139697.6143509354,
+   "with_transfers_milliseconds_per_batch": 0.11964307399466634,
+   "compute_only_positions_per_second": 3110552.588069789,
+   "compute_only_milliseconds_per_batch": 0.0823004893027246
+  },
+  {
+   "batch": 256,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 543798.8374974885,
+   "with_transfers_milliseconds_per_batch": 0.470762315671891,
+   "compute_only_positions_per_second": 604719.2582589271,
+   "compute_only_milliseconds_per_batch": 0.42333693942055106
+  },
+  {
+   "batch": 256,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 1225575.3226960318,
+   "with_transfers_milliseconds_per_batch": 0.20888149039819837,
+   "compute_only_positions_per_second": 1527729.8413295308,
+   "compute_only_milliseconds_per_batch": 0.16756889410316944
+  },
+  {
+   "batch": 1024,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 2512696.473648903,
+   "with_transfers_milliseconds_per_batch": 0.40753032080829144,
+   "compute_only_positions_per_second": 2750419.8495913977,
+   "compute_only_milliseconds_per_batch": 0.3723067953251302
+  },
+  {
+   "batch": 1024,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 8054394.887026036,
+   "with_transfers_milliseconds_per_batch": 0.127135559450835,
+   "compute_only_positions_per_second": 12118824.259160658,
+   "compute_only_milliseconds_per_batch": 0.08449664572253823
+  },
+  {
+   "batch": 1024,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 2020429.1391606615,
+   "with_transfers_milliseconds_per_batch": 0.5068230209872127,
+   "compute_only_positions_per_second": 2286097.0813471233,
+   "compute_only_milliseconds_per_batch": 0.4479249846190214
+  },
+  {
+   "batch": 1024,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 4709539.352816978,
+   "with_transfers_milliseconds_per_batch": 0.21743103163316846,
+   "compute_only_positions_per_second": 6108514.502907319,
+   "compute_only_milliseconds_per_batch": 0.16763486433774233
+  },
+  {
+   "batch": 4096,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 9850819.254730018,
+   "with_transfers_milliseconds_per_batch": 0.41580297984182835,
+   "compute_only_positions_per_second": 11238824.497329693,
+   "compute_only_milliseconds_per_batch": 0.3644509264267981
+  },
+  {
+   "batch": 4096,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 16125891.912178911,
+   "with_transfers_milliseconds_per_batch": 0.25400145445019007,
+   "compute_only_positions_per_second": 47687857.44348295,
+   "compute_only_milliseconds_per_batch": 0.08589188568294048
+  },
+  {
+   "batch": 4096,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 8198587.660204683,
+   "with_transfers_milliseconds_per_batch": 0.4995982442051172,
+   "compute_only_positions_per_second": 9177766.455460802,
+   "compute_only_milliseconds_per_batch": 0.44629595009610057
+  },
+  {
+   "batch": 4096,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 18425427.16036137,
+   "with_transfers_milliseconds_per_batch": 0.22230149479582906,
+   "compute_only_positions_per_second": 24113019.185377292,
+   "compute_only_milliseconds_per_batch": 0.16986674163490534
+  },
+  {
+   "batch": 16384,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 11820754.943854116,
+   "with_transfers_milliseconds_per_batch": 1.3860366852895822,
+   "compute_only_positions_per_second": 24617723.94260904,
+   "compute_only_milliseconds_per_batch": 0.6655367506027687
+  },
+  {
+   "batch": 16384,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 17816584.041323625,
+   "with_transfers_milliseconds_per_batch": 0.9195926650136244,
+   "compute_only_positions_per_second": 80554971.99152073,
+   "compute_only_milliseconds_per_batch": 0.20338905960670672
+  },
+  {
+   "batch": 16384,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 15793756.70589178,
+   "with_transfers_milliseconds_per_batch": 1.037371937854914,
+   "compute_only_positions_per_second": 20086502.23453211,
+   "compute_only_milliseconds_per_batch": 0.8156721269187983
+  },
+  {
+   "batch": 16384,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 28574416.418416493,
+   "with_transfers_milliseconds_per_batch": 0.5733800389862154,
+   "compute_only_positions_per_second": 46663915.012757465,
+   "compute_only_milliseconds_per_batch": 0.3511064169288147
+  },
+  {
+   "batch": 65536,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 12754216.923132466,
+   "with_transfers_milliseconds_per_batch": 5.138378968695179,
+   "compute_only_positions_per_second": 27325804.081665184,
+   "compute_only_milliseconds_per_batch": 2.398319178610109
+  },
+  {
+   "batch": 65536,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 18805155.3679238,
+   "with_transfers_milliseconds_per_batch": 3.485001783701591,
+   "compute_only_positions_per_second": 87796188.90449342,
+   "compute_only_milliseconds_per_batch": 0.7464560912922025
+  },
+  {
+   "batch": 65536,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 17515609.782636482,
+   "with_transfers_milliseconds_per_batch": 3.741576845641248,
+   "compute_only_positions_per_second": 22102100.046995167,
+   "compute_only_milliseconds_per_batch": 2.965148101793602
+  },
+  {
+   "batch": 65536,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 31300591.079633106,
+   "with_transfers_milliseconds_per_batch": 2.0937623776262626,
+   "compute_only_positions_per_second": 49862390.45707656,
+   "compute_only_milliseconds_per_batch": 1.3143373071216047
+  },
+  {
+   "batch": 262144,
+   "layout": "1",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 12982827.969747541,
+   "with_transfers_milliseconds_per_batch": 20.191594667267054,
+   "compute_only_positions_per_second": 27636611.0786988,
+   "compute_only_milliseconds_per_batch": 9.485388756729662
+  },
+  {
+   "batch": 262144,
+   "layout": "1",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 19316211.16102618,
+   "with_transfers_milliseconds_per_batch": 13.571191462688148,
+   "compute_only_positions_per_second": 90890119.96646163,
+   "compute_only_milliseconds_per_batch": 2.8841858729720116
+  },
+  {
+   "batch": 262144,
+   "layout": "2a",
+   "sigmoid": "table",
+   "with_transfers_positions_per_second": 17726365.700341117,
+   "with_transfers_milliseconds_per_batch": 14.788366912398487,
+   "compute_only_positions_per_second": 22251643.186455213,
+   "compute_only_milliseconds_per_batch": 11.780882778111845
+  },
+  {
+   "batch": 262144,
+   "layout": "2a",
+   "sigmoid": "true",
+   "with_transfers_positions_per_second": 32110509.067405,
+   "with_transfers_milliseconds_per_batch": 8.16380704054609,
+   "compute_only_positions_per_second": 50572857.90078509,
+   "compute_only_milliseconds_per_batch": 5.183491914067417
+  }
+ ]
+}

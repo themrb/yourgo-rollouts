@@ -1,0 +1,30 @@
+gnubg 0
+gnubg 1
+gnubg 2
+gnubg 3
+gnubg 4
+gnubg 5
+gnubg 6
+gnubg 7
+gnubg 8
+gnubg 9
+gnubg 10
+gnubg 11
+gnubg 12
+gnubg 13
+gnubg 14
+gnubg 15
+gnubg 16
+gnubg 17
+gnubg 18
+gnubg 19
+gnubg 20
+gnubg 21
+gnubg 22
+gnubg 23
+gnubg 24
+gnubg 25
+gnubg 26
+gnubg 27
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

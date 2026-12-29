@@ -1,0 +1,2 @@
+gnubg, 10 processes: 3114 contact positions at 2-ply cubeless in 2.60 s: 1198 a second
+gnubg, 1 processes: 269 contact positions at 2-ply cubeless in 1.82 s: 148 a second

@@ -1,0 +1,9 @@
+3-ply 2.9 ms (gnubg 153 ms CPU, same bits); 4-ply 24.9 ms (gnubg 2649 ms CPU, same bits); 5-ply 486.3 ms
+3-ply 3.6 ms (gnubg 124 ms CPU, same bits); 4-ply 26.1 ms (gnubg 1687 ms CPU, same bits); 5-ply 628.1 ms
+3-ply 3.2 ms (gnubg 150 ms CPU, same bits); 4-ply 28.5 ms (gnubg 2603 ms CPU, same bits); 5-ply 433.5 ms
+3-ply 2.8 ms (gnubg 98 ms CPU, same bits); 4-ply 29.1 ms (gnubg 3310 ms CPU, same bits); 5-ply 402.9 ms
+3-ply 3.2 ms (gnubg 121 ms CPU, same bits); 4-ply 34.5 ms (gnubg 2946 ms CPU, same bits); 5-ply 386.0 ms
+3-ply 2.8 ms (gnubg 100 ms CPU, same bits); 4-ply 18.5 ms (gnubg 1487 ms CPU, same bits); 5-ply 538.9 ms
+3-ply 2.5 ms (gnubg 85 ms CPU, same bits); 4-ply 17.0 ms (gnubg 972 ms CPU, same bits); 5-ply 340.7 ms
+3-ply 2.5 ms (gnubg 113 ms CPU, same bits); 4-ply 24.0 ms (gnubg 1304 ms CPU, same bits); 5-ply 521.7 ms
+{3: 'mean 3.0 ms', 'gnubg 3': 'mean 117.9 ms', 4: 'mean 25.3 ms', 'gnubg 4': 'mean 2119.8 ms', 5: 'mean 467.3 ms'}

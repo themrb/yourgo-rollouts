@@ -1,0 +1,15 @@
+class  0:      8 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  4:      6 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  6:     90 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  8:    543 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  9:    437 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class 10:   3916 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+5000 positions at 2-ply cubeless: 0 differ from gnubg (GPU 4.15 s)
+class  0:      6 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  4:      6 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  6:     92 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  8:    468 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  9:    495 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class 10:   3933 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+5000 positions at 2-ply cubeless: 0 differ from gnubg (GPU 10.08 s)
+exit 0

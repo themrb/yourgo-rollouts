@@ -1,0 +1,51 @@
+decision 1: gnubg 1.81 s for 3 x 1296; equity ours -0.4550 gnubg -0.4577 (se 0.0034, 0.0034)
+decision 2: gnubg 1.89 s for 3 x 1296; equity ours +0.7164 gnubg +0.7122 (se 0.0021, 0.0021)
+decision 3: gnubg 2.08 s for 3 x 1296; equity ours +0.2190 gnubg +0.2192 (se 0.0027, 0.0026)
+decision 4: gnubg 2.18 s for 3 x 1296; equity ours +0.6965 gnubg +0.6947 (se 0.0028, 0.0028)
+decision 5: gnubg 1.68 s for 3 x 1296; equity ours -0.2391 gnubg -0.2421 (se 0.0027, 0.0027)
+decision 6: gnubg 0.90 s for 3 x 1296; equity ours +1.7523 gnubg +1.7543 (se 0.0023, 0.0023)
+decision 7: gnubg 2.51 s for 3 x 1296; equity ours +0.8500 gnubg +0.8477 (se 0.0014, 0.0016)
+decision 8: gnubg 1.46 s for 3 x 1296; equity ours +1.0775 gnubg +1.0781 (se 0.0024, 0.0025)
+decision 9: gnubg 3.01 s for 3 x 1296; equity ours -0.2033 gnubg -0.1999 (se 0.0017, 0.0017)
+decision 10: gnubg 2.16 s for 3 x 1296; equity ours -0.6417 gnubg -0.6351 (se 0.0040, 0.0039)
+decision 11: gnubg 1.99 s for 3 x 1296; equity ours +0.2862 gnubg +0.2902 (se 0.0023, 0.0023)
+decision 12: gnubg 2.03 s for 3 x 1296; equity ours +0.1694 gnubg +0.1724 (se 0.0027, 0.0026)
+decision 13: gnubg 1.71 s for 3 x 1296; equity ours +0.8954 gnubg +0.8942 (se 0.0020, 0.0021)
+decision 14: gnubg 1.33 s for 3 x 1296; equity ours +0.8265 gnubg +0.8205 (se 0.0023, 0.0023)
+decision 15: gnubg 2.13 s for 3 x 1296; equity ours +0.8023 gnubg +0.8029 (se 0.0017, 0.0018)
+decision 16: gnubg 1.08 s for 3 x 1296; equity ours +1.0682 gnubg +1.0647 (se 0.0025, 0.0025)
+decision 17: gnubg 2.84 s for 3 x 1296; equity ours -0.1545 gnubg -0.1571 (se 0.0018, 0.0018)
+decision 18: gnubg 2.51 s for 3 x 1296; equity ours +0.2429 gnubg +0.2425 (se 0.0018, 0.0018)
+decision 19: gnubg 2.36 s for 3 x 1296; equity ours +0.7590 gnubg +0.7599 (se 0.0020, 0.0020)
+decision 20: gnubg 2.06 s for 3 x 1296; equity ours +0.1303 gnubg +0.1320 (se 0.0026, 0.0027)
+decision 21: gnubg 2.08 s for 3 x 1296; equity ours +0.4095 gnubg +0.4067 (se 0.0024, 0.0025)
+decision 22: gnubg 3.16 s for 3 x 1296; equity ours +0.7468 gnubg +0.7455 (se 0.0018, 0.0019)
+decision 23: gnubg 1.81 s for 3 x 1296; equity ours +0.4652 gnubg +0.4677 (se 0.0041, 0.0042)
+decision 24: gnubg 1.13 s for 3 x 1296; equity ours +1.4489 gnubg +1.4437 (se 0.0030, 0.0031)
+decision 25: gnubg 1.98 s for 3 x 1296; equity ours -0.0566 gnubg -0.0668 (se 0.0036, 0.0037)
+decision 26: gnubg 2.61 s for 3 x 1296; equity ours +0.1437 gnubg +0.1415 (se 0.0016, 0.0016)
+decision 27: gnubg 2.18 s for 3 x 1296; equity ours +0.1580 gnubg +0.1565 (se 0.0033, 0.0032)
+decision 28: gnubg 1.78 s for 3 x 1296; equity ours +0.6567 gnubg +0.6531 (se 0.0030, 0.0029)
+decision 29: gnubg 2.16 s for 3 x 1296; equity ours +0.0189 gnubg +0.0200 (se 0.0028, 0.0028)
+decision 30: gnubg 1.57 s for 3 x 1296; equity ours -0.6806 gnubg -0.6788 (se 0.0025, 0.0024)
+decision 31: gnubg 1.91 s for 3 x 1296; equity ours -0.4621 gnubg -0.4629 (se 0.0027, 0.0029)
+decision 32: gnubg 2.49 s for 3 x 1296; equity ours +0.0637 gnubg +0.0634 (se 0.0021, 0.0020)
+decision 33: gnubg 2.56 s for 3 x 1296; equity ours +0.0246 gnubg +0.0239 (se 0.0022, 0.0023)
+decision 34: gnubg 1.78 s for 3 x 1296; equity ours +0.2676 gnubg +0.2666 (se 0.0035, 0.0034)
+decision 35: gnubg 1.71 s for 3 x 1296; equity ours +0.1295 gnubg +0.1261 (se 0.0038, 0.0038)
+decision 36: gnubg 2.91 s for 3 x 1296; equity ours +0.8283 gnubg +0.8299 (se 0.0020, 0.0020)
+decision 37: gnubg 2.81 s for 3 x 1296; equity ours +0.0548 gnubg +0.0563 (se 0.0016, 0.0016)
+decision 38: gnubg 1.13 s for 3 x 1296; equity ours +1.3015 gnubg +1.3023 (se 0.0031, 0.0029)
+decision 39: gnubg 2.31 s for 3 x 1296; equity ours +0.6503 gnubg +0.6490 (se 0.0020, 0.0020)
+decision 40: gnubg 1.56 s for 3 x 1296; equity ours -0.4975 gnubg -0.4966 (se 0.0040, 0.0039)
+settings: {'out': 'rollouts/out/bench2/ro_tN_trunc10_fma.json', 'decisions': 40, 'trials': 1296, 'truncate': 10, 'threads': 10, 'seed': 8, 'mode': 'fma', 'batch': 16, 'nocache': 0}
+rollouts: 120
+gnubg_trials_per_second: 1912.1969554797515
+ours_trials_per_second: 1892.0198378592406
+speedup: 0.989448201157998
+ours_evaluations_per_second: 5978446.644862815
+ours_evaluations_per_trial: 3159.822389403292
+z_all: {'n': 714, 'mean': 0.02583800699896118, 'sd': 0.8545830522388616, 'beyond_2': 15, 'beyond_3': 0, 'largest': 2.634169398775086}
+z_equity: {'n': 120, 'mean': 0.12230294014196734, 'sd': 0.8744104945076523, 'beyond_2': 2, 'largest': 2.443269278250513}
+mean_abs_equity_difference: 0.0025978096722363343
+median_se_equity: {'ours': 0.002549498963137704, 'gnubg': 0.0025725}

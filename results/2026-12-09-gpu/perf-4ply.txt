@@ -1,0 +1,11 @@
+CPU profile of four 4-ply looks (money.mat game 1 steps 4 and 9, game 2 steps 5 and 9), perf, instrumented engine with the log off
+net (both kinds)             28.5%
+cache                        19.8%
+move generation              13.9%
+hand-built inputs            9.5%
+cube arithmetic              6.7%
+position keys                5.5%
+classify and sanity check    5.4%
+choosing plays               4.4%
+other                        4.2%
+per-point inputs             2.2%

@@ -1,0 +1,27 @@
+decision 1: gnubg 3.47 s for 3 x 1296; equity ours -0.1365 gnubg -0.1378 (se 0.0017, 0.0017)
+decision 2: gnubg 2.99 s for 3 x 1296; equity ours +0.0910 gnubg +0.0885 (se 0.0014, 0.0014)
+decision 3: gnubg 2.63 s for 3 x 1296; equity ours -0.3506 gnubg -0.3563 (se 0.0035, 0.0035)
+decision 4: gnubg 2.77 s for 3 x 1296; equity ours +0.8253 gnubg +0.8266 (se 0.0028, 0.0026)
+decision 5: gnubg 2.03 s for 3 x 1296; equity ours +0.7233 gnubg +0.7240 (se 0.0016, 0.0017)
+decision 6: gnubg 1.58 s for 3 x 1296; equity ours -0.6765 gnubg -0.6753 (se 0.0017, 0.0018)
+decision 7: gnubg 2.52 s for 3 x 1296; equity ours +0.3055 gnubg +0.3050 (se 0.0026, 0.0028)
+decision 8: gnubg 2.16 s for 3 x 1296; equity ours -0.1713 gnubg -0.1727 (se 0.0027, 0.0027)
+decision 9: gnubg 2.01 s for 3 x 1296; equity ours +0.5642 gnubg +0.5649 (se 0.0031, 0.0032)
+decision 10: gnubg 2.59 s for 3 x 1296; equity ours -0.1769 gnubg -0.1776 (se 0.0018, 0.0018)
+decision 11: gnubg 1.72 s for 3 x 1296; equity ours -0.6557 gnubg -0.6538 (se 0.0018, 0.0019)
+decision 12: gnubg 2.68 s for 3 x 1296; equity ours +0.5897 gnubg +0.5951 (se 0.0028, 0.0028)
+decision 13: gnubg 2.43 s for 3 x 1296; equity ours +0.4610 gnubg +0.4635 (se 0.0029, 0.0029)
+decision 14: gnubg 1.96 s for 3 x 1296; equity ours +0.5713 gnubg +0.5740 (se 0.0023, 0.0023)
+decision 15: gnubg 3.05 s for 3 x 1296; equity ours +0.9515 gnubg +0.9581 (se 0.0033, 0.0034)
+decision 16: gnubg 1.65 s for 3 x 1296; equity ours +0.5597 gnubg +0.5580 (se 0.0023, 0.0023)
+settings: {'out': 'rollouts/out/bench1/ro_tN_trunc10.json', 'decisions': 16, 'trials': 1296, 'truncate': 10, 'threads': 10, 'seed': 6, 'mode': 'exact', 'batch': 16}
+rollouts: 48
+gnubg_trials_per_second: 1626.7428111539086
+ours_trials_per_second: 1304.2187028622097
+speedup: 0.8017362633599587
+ours_evaluations_per_second: 6307494.450513936
+ours_evaluations_per_trial: 4836.224504886832
+z_all: {'n': 288, 'mean': 0.05039836509873063, 'sd': 0.9511681072402234, 'beyond_2': 8, 'beyond_3': 2, 'largest': 3.47889322681159}
+z_equity: {'n': 48, 'mean': -0.33765576359174504, 'sd': 0.8464988788846292, 'beyond_2': 0, 'largest': 1.7696372539706358}
+mean_abs_equity_difference: 0.0026389508677060365
+median_se_equity: {'ours': 0.002360459621942889, 'gnubg': 0.0024435000000000004}

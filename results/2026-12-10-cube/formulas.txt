@@ -1,0 +1,2 @@
+money: 2004000 answers, 0 differ in any bit
+match: 2000000 answers, 0 differ in any bit

@@ -1,0 +1,1 @@
+4200000 positions with a roll, 68281799 plays (500624 rolls with none, 1896770 pruned, 1459 with more than 64 plays, 0 answers finished on the CPU): differing {'number': 0, 'plays': 0, 'scores': 0, 'kept': 0, 'chosen': 0, 'chances': 0}

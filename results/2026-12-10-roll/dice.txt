@@ -1,0 +1,5 @@
+dice: 14508 rolls, 0 differ from gnubg's
+gnubg's rollout command, play 8/5 6/5: largest difference in seven numbers 0.0000004, in their errors 0.0000004; CF gnubg +0.278335 ours +0.278335
+gnubg's rollout command, play 24/23 13/10: largest difference in seven numbers 0.0000005, in their errors 0.0000005; CF gnubg +0.018433 ours +0.018433
+gnubg's rollout command, play 8/5 6/5: largest difference in seven numbers 0.0000004, in their errors 0.0000004; CF gnubg +0.278335 ours +0.278335
+gnubg's rollout command, play 24/23 13/10: largest difference in seven numbers 0.0000005, in their errors 0.0000005; CF gnubg +0.018433 ours +0.018433

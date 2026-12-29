@@ -1,0 +1,26 @@
+yourgo-rollouts is an independent companion to GNU Backgammon (gnubg), and derives from it.
+
+GNU Backgammon is Copyright (C) 1998-2026 by Gary Wong, Joseph Heled, Oystein Johansen, Joern Thyssen and the gnubg
+AUTHORS (https://www.gnu.org/software/gnubg/), and is licensed under the GNU General Public License, version 3 or (at
+your option) any later version. This program as a whole is therefore licensed under the GNU General Public License,
+version 3 or any later version. The full text of the licence is in the file COPYING.
+
+What comes from gnubg, by way of its fork github.com/themrb/gnubg (branch analysis, commit 84b920b3):
+- src/gnubg/, its source: bearoff.c, bearoff.h, bearoffgammon.c, bearoffgammon.h, isaac.c, isaac.h, isaacs.h and the SFMT
+  files whole and unchanged; the .inc files cut unchanged from eval.c and lib/sigmoid.h (tools/extract_gnubg.sh).
+  src/gnubg/shim/ is ours: stand-ins for gnubg's own headers.
+- Ported or rewritten from it in December 2026: src/ and gpu/ (gnubg's positionid.c, eval.c, matchequity.c, rollout.c, dice.c,
+  lib/neuralnetsse.c and lib/inputs.c). Each file says so at its head.
+- At run time it reads gnubg's network weights (gnubg.wd) and bearoff databases (gnubg_os0.bd, gnubg_ts0.bd), which are
+  not copied into this repository.
+
+Two pieces inside gnubg have their own terms: the SFMT random number generator (src/gnubg/SFMT*) is under the 3-clause
+BSD licence, in LICENSE.SFMT; ISAAC (src/gnubg/isaac*) is by Bob Jenkins, public domain, with gnubg's modifications.
+
+    This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+    Public License as published by the Free Software Foundation, either version 3 of the License, or (at your
+    option) any later version.
+
+    This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+    implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+    for more details.

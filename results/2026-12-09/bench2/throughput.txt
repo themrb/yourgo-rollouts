@@ -1,0 +1,22 @@
+The number of threads has been set to 1.
+threads                                            10
+game_positions_class_mix                           {'0': 0.0012424968937577655, '4': 0.002099994750013125, '6': 0.024412438968902578, '8': 0.11117722205694486, '9': 0.06898482753793116, '10': 0.7920830197924505}
+ours_1thread_game_exact                            1,524,866
+ours_1thread_game_fma                              1,535,713
+ours_1thread_calibrate_exact                       1,109,654
+ours_1thread_calibrate_fma                         1,109,180
+ours_stage_split_exact_game                        {'classify_encode': 0.3927037055782578, 'net': 0.5720936439322041, 'corrections': 0.035202650489538155, 'seconds_per_position': 6.486767274327576e-07, 'net_positions': 388947, 'database_positions': 11053}
+ours_1thread_encode_only_game                      4,141,760
+contact_inputs_nonzero_fraction                    0.20022348796424191
+ours_1thread_contact_net_sparse_exact              2,455,722
+ours_1thread_contact_net_sparse_fma                2,457,266
+ours_1thread_contact_net_dense_fma                 425,372
+ours_10threads_game_exact                          8,018,869
+ours_10threads_game_fma                            7,998,978
+ours_10threads_calibrate_exact                     6,233,733
+ours_10threads_calibrate_fma                       6,163,411
+gnubg_calibrate_1thread                            1145296
+gnubg_calibrate_10threads                          3837722
+gnubg_python_evaluate_1thread_game_raw             583,626
+gnubg_python_call_and_cache_hit_seconds            1.0895904060453176e-06
+gnubg_1thread_game_fresh_evaluations_estimate      1,602,989

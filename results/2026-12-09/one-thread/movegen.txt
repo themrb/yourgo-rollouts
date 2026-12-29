@@ -1,0 +1,1 @@
+20000 positions x 21 rolls: 7399264 plays, 17.6 per roll; 0.99 s: 7,444,981 plays per second (includes about 0.3 microseconds of Python per call, 0.13 s)

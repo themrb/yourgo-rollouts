@@ -1,0 +1,9 @@
+class                 positions  class differs  bits differ    largest |  FMA mode differs    largest
+over                       1469              0            0   0.00e+00 |                 0   0.00e+00
+bearoff two-sided          2543              0            0   0.00e+00 |                 0   0.00e+00
+bearoff one-sided         32587              0            0   0.00e+00 |                 0   0.00e+00
+race                     148330              0            0   0.00e+00 |             38137   1.37e-06
+crashed                  125917              0            0   0.00e+00 |            120148   1.03e-03
+contact                 1689154              0            0   0.00e+00 |           1677107   1.17e-03
+total 2000000 positions; exact mode: 0 differ from gnubg 1.1.0a16+yourgo.7.gcc14.avx.nofm
+exit 0

@@ -1,0 +1,9 @@
+class                 positions  class differs  inputs differ  (inputs)  outputs differ   largest
+over                       1469              0              0         0               0   0.0e+00
+bearoff two-sided          2543              0              0         0               0   0.0e+00
+bearoff one-sided         32587              0              0         0               0   0.0e+00
+race                     148330              0              0         0               0   0.0e+00
+crashed                  125917              0              0         0               0   0.0e+00
+contact                 1689154              0              0         0               0   0.0e+00
+total 2000000 positions: identical in every bit
+exit 0

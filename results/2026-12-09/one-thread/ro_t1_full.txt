@@ -1,0 +1,15 @@
+decision 1: gnubg 58.08 s for 3 x 1296; equity ours +1.3623 gnubg +1.3540 (se 0.0058, 0.0061)
+decision 2: gnubg 42.99 s for 3 x 1296; equity ours +0.0852 gnubg +0.0772 (se 0.0043, 0.0044)
+decision 3: gnubg 36.03 s for 3 x 1296; equity ours +0.2150 gnubg +0.2129 (se 0.0058, 0.0056)
+decision 4: gnubg 13.25 s for 3 x 1296; equity ours +1.6807 gnubg +1.6789 (se 0.0033, 0.0036)
+settings: {'out': 'rollouts/out/small1/ro_t1_full.json', 'decisions': 4, 'trials': 1296, 'truncate': 0, 'threads': 1, 'seed': 12, 'mode': 'exact', 'batch': 16, 'nocache': 0}
+rollouts: 12
+gnubg_trials_per_second: 103.44395777949259
+ours_trials_per_second: 108.39150310214588
+speedup: 1.04782826787428
+ours_evaluations_per_second: 1237841.0225856479
+ours_evaluations_per_trial: 11420.092785493827
+z_all: {'n': 72, 'mean': 0.04217398873361081, 'sd': 0.8662887038078415, 'beyond_2': 2, 'beyond_3': 0, 'largest': 2.24055562638748}
+z_equity: {'n': 12, 'mean': 0.3486761785288406, 'sd': 0.727288918409698, 'beyond_2': 0, 'largest': 1.452499723965234}
+mean_abs_equity_difference: 0.004413999325064072
+median_se_equity: {'ours': 0.004854066684576639, 'gnubg': 0.0048495}

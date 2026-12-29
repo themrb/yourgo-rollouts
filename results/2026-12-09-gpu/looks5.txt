@@ -1,0 +1,9 @@
+LOOK money.mat game 1 step 4 plies 3 seconds 0.52 cpu 0.47
+LOOK money.mat game 1 step 4 plies 4 seconds 11.21 cpu 10.15
+LOOK money.mat game 1 step 4 plies 5 seconds 384.95 cpu 222.63
+LOOK money.mat game 1 step 9 plies 3 seconds 0.52 cpu 0.33
+LOOK money.mat game 1 step 9 plies 4 seconds 11.38 cpu 6.51
+LOOK money.mat game 1 step 9 plies 5 seconds 419.61 cpu 122.75
+LOOK money.mat game 2 step 5 plies 3 seconds 0.16 cpu 0.16
+LOOK money.mat game 2 step 5 plies 4 seconds 1.89 cpu 1.87
+LOOK money.mat game 2 step 5 plies 5 seconds 121.00 cpu 61.08

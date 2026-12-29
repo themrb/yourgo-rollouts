@@ -1,0 +1,23 @@
+decision 1: gnubg 8.35 s for 3 x 1296; equity ours -0.6078 gnubg -0.6093 (se 0.0014, 0.0013)
+decision 2: gnubg 6.52 s for 3 x 1296; equity ours -0.3333 gnubg -0.3330 (se 0.0002, 0.0002)
+decision 3: gnubg 4.30 s for 3 x 1296; equity ours -0.4784 gnubg -0.4786 (se 0.0002, 0.0002)
+decision 4: gnubg 6.59 s for 3 x 1296; equity ours +0.6828 gnubg +0.6789 (se 0.0032, 0.0032)
+decision 5: gnubg 11.32 s for 3 x 1296; equity ours +0.5181 gnubg +0.5168 (se 0.0012, 0.0012)
+decision 6: gnubg 18.10 s for 3 x 1296; equity ours -0.3481 gnubg -0.3463 (se 0.0020, 0.0021)
+decision 7: gnubg 15.20 s for 3 x 1296; equity ours +0.3457 gnubg +0.3463 (se 0.0018, 0.0017)
+decision 8: gnubg 8.81 s for 3 x 1296; equity ours +0.7478 gnubg +0.7536 (se 0.0030, 0.0030)
+decision 9: gnubg 9.08 s for 3 x 1296; equity ours +0.6499 gnubg +0.6480 (se 0.0018, 0.0019)
+decision 10: gnubg 7.42 s for 3 x 1296; equity ours +1.1799 gnubg +1.1844 (se 0.0031, 0.0031)
+decision 11: gnubg 18.36 s for 3 x 1296; equity ours +0.0913 gnubg +0.0905 (se 0.0021, 0.0022)
+decision 12: gnubg 18.41 s for 3 x 1296; equity ours +0.1605 gnubg +0.1581 (se 0.0021, 0.0021)
+settings: {'out': 'rollouts/out/small1/ro_t1_trunc10.json', 'decisions': 12, 'trials': 1296, 'truncate': 10, 'threads': 1, 'seed': 11, 'mode': 'exact', 'batch': 16, 'nocache': 0}
+rollouts: 36
+gnubg_trials_per_second: 352.24980437040136
+ours_trials_per_second: 366.48980931715744
+speedup: 1.0404258704194547
+ours_evaluations_per_second: 1200706.4249654328
+ours_evaluations_per_trial: 3276.2341392318244
+z_all: {'n': 204, 'mean': -0.001715277556200484, 'sd': 0.8548584520185738, 'beyond_2': 5, 'beyond_3': 1, 'largest': 3.1816869286630345}
+z_equity: {'n': 36, 'mean': -0.0942587446771111, 'sd': 0.8728035793583346, 'beyond_2': 1, 'largest': 2.1057708139820757}
+mean_abs_equity_difference: 0.0018475734014435183
+median_se_equity: {'ours': 0.001984749023425876, 'gnubg': 0.0019275}

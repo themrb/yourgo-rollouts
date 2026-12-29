@@ -1,0 +1,15 @@
+decision 1: gnubg 8.87 s for 3 x 1296; equity ours -0.5921 gnubg -0.5867 (se 0.0037, 0.0038)
+decision 2: gnubg 8.60 s for 3 x 1296; equity ours +0.5766 gnubg +0.5770 (se 0.0024, 0.0024)
+decision 3: gnubg 9.42 s for 3 x 1296; equity ours +0.5625 gnubg +0.5634 (se 0.0020, 0.0020)
+decision 4: gnubg 9.77 s for 3 x 1296; equity ours +0.2734 gnubg +0.2782 (se 0.0035, 0.0034)
+settings: {'out': 'rollouts/out/bench2/ro_t1_trunc10.json', 'decisions': 4, 'trials': 1296, 'truncate': 10, 'threads': 1, 'seed': 5, 'mode': 'exact', 'batch': 16, 'nocache': 0}
+rollouts: 12
+gnubg_trials_per_second: 424.17162818391745
+ours_trials_per_second: 439.92764535362494
+speedup: 1.0371453820171013
+ours_evaluations_per_second: 1247500.917349844
+ours_evaluations_per_trial: 2835.6956661522636
+z_all: {'n': 72, 'mean': -0.07628108540715371, 'sd': 0.6402801223983958, 'beyond_2': 0, 'beyond_3': 0, 'largest': 1.5078780861539371}
+z_equity: {'n': 12, 'mean': -0.11611999359705535, 'sd': 0.5018756028185267, 'beyond_2': 0, 'largest': 1.0239161532248686}
+mean_abs_equity_difference: 0.0018380425353873152
+median_se_equity: {'ours': 0.0027449697633380402, 'gnubg': 0.0027825000000000003}

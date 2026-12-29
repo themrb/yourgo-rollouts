@@ -1,0 +1,51 @@
+19 looks
+  evals              total   31,694,201  mean    1,668,116
+  evals_distinct     total   24,974,780  mean    1,314,462
+  prune              total  113,881,536  mean    5,993,765
+  prune_distinct     total   78,860,681  mean    4,150,562
+  prune_cache_hits   total   21,174,058  mean    1,114,424
+  rolls              total    5,529,447  mean      291,024
+  plays              total  146,694,558  mean    7,720,766
+  nodes              total      263,307  mean       13,858
+  cubeful_asked      total   50,596,890  mean    2,662,994
+  cubeful_hits       total   14,416,541  mean      758,765
+  cubeful0_hits      total   14,341,939  mean      754,839
+  cubeful0_miss      total   35,917,042  mean    1,890,371
+  cubefuln_hits      total       74,602  mean        3,926
+  cubefuln_miss      total      263,307  mean       13,858
+  plain0_hits        total    4,222,841  mean      222,255
+  classes: {6: '0.20%', 8: '4.30%', 9: '0.62%', 10: '94.88%'}
+  0-ply answers asked 50,258,981; from the cache 36.9%; worked out 31,694,201, different 24,974,780 (21.2% repeats)
+  pruning asked 135,055,594; from the cache 15.7%; worked out, repeats 30.8%
+stage depth looks | mean nodes, distinct | rolls | plays | prune | evals worked out (min median max)
+  1  0  14 |        11        11 |       231 |       4659 |       3986 | 106 821 6664 mean 1520 distinct 1520
+  2  0  13 |         5         5 |       113 |       2243 |        390 | 0 0 1 mean 0 distinct 0
+  2  1  13 |       100       100 |      2090 |      49592 |      36212 | 852 6861 25696 mean 9391 distinct 9389
+  3  0  11 |         3         3 |        71 |       1415 |        987 | 0 13 289 mean 42 distinct 42
+  3  1  11 |        62        62 |      1294 |      34958 |      25989 | 0 182 4818 mean 871 distinct 867
+  3  2  11 |       962       928 |     20192 |     443677 |     343973 | 5716 100455 316429 mean 98381 distinct 97883
+  4  0  10 |         3         3 |        63 |       1149 |       1015 | 5 231 698 mean 294 distinct 288
+  4  1  10 |        55        53 |      1155 |      32719 |      28270 | 191 5690 24381 mean 6578 distinct 5884
+  4  2  10 |       966       848 |     20292 |     440756 |     363163 | 5194 85746 242170 mean 96064 distinct 83567
+  4  3  10 |     15881     12877 |    333503 |    9718078 |    7554191 | 157865 1837867 6818561 mean 2012943 distinct 1540600
+ 20  0  16 |         1         1 |        21 |        456 |        422 | 7 132 304 mean 117 distinct 115
+ 20  1  16 |        17        17 |       366 |       8224 |       6782 | 420 1908 5518 mean 2055 distinct 2034
+ 20  2  16 |       297       286 |      6238 |     163498 |     137382 | 3328 36327 98616 mean 35495 distinct 33424
+ 20  3  16 |      4775      4202 |    100268 |    2249566 |    1718107 | 121982 467286 1279641 mean 543191 distinct 509203
+4 nodes_distinct growth deepest / one before: 15.2
+4 plays growth deepest / one before: 22.0
+4 prune growth deepest / one before: 20.8
+4 evals growth deepest / one before: 21.0
+4 evals_distinct growth deepest / one before: 18.4
+20 nodes_distinct growth deepest / one before: 14.7
+20 plays growth deepest / one before: 13.8
+20 prune growth deepest / one before: 12.5
+20 evals growth deepest / one before: 15.3
+20 evals_distinct growth deepest / one before: 15.2
+evals a look: [16, 4746, 127937, 161420, 206232, 396432, 399724, 494299, 713922, 847311, 1085589, 1321655, 1338165, 2353089, 2793347, 3151832, 3324699, 5301626, 7672160]
+asked stage 0 [464, 171, 712, 673, 1155, 1635, 336, 30, 33, 33, 25, 426, 0, 751, 154, 181, 504, 171, 88]
+asked stage 1 [5, 7, 13, 3, 16, 46, 0, 0, 3, 3, 0, 10, 0, 17, 0, 4, 4, 7, 17]
+asked stage 2 [4, 4, 3, 2, 11, 5, 0, 0, 0, 2, 0, 10, 0, 5, 0, 2, 3, 7, 12]
+asked stage 3 [2, 2, 0, 2, 4, 5, 0, 0, 0, 2, 0, 6, 0, 5, 0, 0, 2, 6, 6]
+asked stage 4 [2, 2, 0, 2, 2, 4, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 2, 4, 4]
+asked stage 20 [1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1]

@@ -1,0 +1,21 @@
+no fault: 0 864 games of 72 roots, 0 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 24
+fault 0, a double that makes no difference is given: caught: 864 games of 72 roots, 32 differ from gnubg's in any bit; match, double: 120 games, 2 differ; match, double, luck off: 2
+fault 1, a side too good to double cashes instead: caught: 864 games of 72 roots, 150 differ from gnubg's in any bit; match, double: 120 games, 3 differ; match, double, luck off: 
+fault 2, too good with no gammon to play for, plays on: caught: 864 games of 72 roots, 7 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 24
+fault 3, luck added up in another order (last bit): caught: 864 games of 72 roots, 618 differ from gnubg's in any bit; match, double: 120 games, 111 differ; match, double, luck off
+fault 4, the Jacoby rule forgotten when a game ends: MISSED (exit 0): 864 games of 72 roots, 0 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 24
+fault 5, luck's plays pruned: caught: 864 games of 72 roots, 457 differ from gnubg's in any bit; match, double: 120 games, 109 differ; match, double, luck off
+fault 6, luck with the deep cube efficiency: caught: 864 games of 72 roots, 496 differ from gnubg's in any bit; match, double: 120 games, 71 differ; match, double, luck off:
+fault 7, luck not multiplied by the cube: caught: 864 games of 72 roots, 88 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 2
+fault 8, the dice lists' second shuffle skipped: caught: 864 games of 72 roots, 714 differ from gnubg's in any bit; match, double: 120 games, 116 differ; match, double, luck off
+fault 9, the two-sided database not the end: caught: 864 games of 72 roots, 38 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 2
+fault 10, results of odd turns not turned round: caught: 864 games of 72 roots, 463 differ from gnubg's in any bit; match, double: 120 games, 68 differ; match, double, luck off:
+fault 11, a cube decision before a rolled-out double's first roll: caught: 864 games of 72 roots, 87 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 2
+fault 12, the cube not turned after a take: caught: 864 games of 72 roots, 100 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 
+fault 13, a pass counted as a point for the passer: caught: 864 games of 72 roots, 291 differ from gnubg's in any bit; match, double: 120 games, 7 differ; match, double, luck off: 
+fault 14, a double's equity not doubled: caught: 864 games of 72 roots, 206 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 
+fault 15, the doubled side's result not in the first cube's units: caught: 864 games of 72 roots, 96 differ from gnubg's in any bit; match, double: 120 games, 0 differ; match, double, luck off: 2
+fault 16, ties in the filter settled by the order plays are generated: caught: 864 games of 72 roots, 34 differ from gnubg's in any bit; match, double: 120 games, 8 differ; match, double, luck off: 2
+missed: [4]
+fault 4 again, on games that end at once with a gammon:
+2160 games of 60 roots, 720 differ from gnubg's in any bit; match, no double: 612 games, 0 differ; match, no double, luc

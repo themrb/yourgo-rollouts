@@ -1,0 +1,9 @@
+fault 0, the pip loss of a double's indirect shot (three dice instead of two): class differs 0, positions with an input differing 204186, with an output differing 204186 of 400000
+fault 1, the weights of a point 7 to 11 pips away read one bit off: class differs 0, positions with an input differing 286213, with an output differing 286213 of 400000
+fault 2, a division instead of the rounded reciprocal (last bit of one input): class differs 0, positions with an input differing 175276, with an output differing 139847 of 400000
+fault 3, the output sums folded in another order (last bit of an output): class differs 0, positions with an input differing 0, with an output differing 145383 of 400000
+fault 4, crashed: one chequer more: class differs 4346, positions with an input differing 1630, with an output differing 4346 of 400000
+fault 5, a gammon chance just under 0.0001 kept: class differs 0, positions with an input differing 0, with an output differing 2 of 400000
+fault 6, race: the crossover count from the 7 point on, wrong weight: class differs 0, positions with an input differing 23076, with an output differing 16010 of 400000
+missed: none
+exit 0

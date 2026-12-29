@@ -1,0 +1,2 @@
+threads 1 trials 36 x 2 plays: 11.21 s wall, 11.20 s CPU, 6.42 trials/s, 0.1556 CPU s per trial
+threads 10 trials 36 x 2 plays: 2.39 s wall, 21.48 s CPU, 30.15 trials/s, 0.2984 CPU s per trial

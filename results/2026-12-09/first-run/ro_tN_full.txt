@@ -1,0 +1,19 @@
+decision 1: gnubg 6.75 s for 3 x 1296; equity ours +0.3732 gnubg +0.3747 (se 0.0033, 0.0035)
+decision 2: gnubg 2.93 s for 3 x 1296; equity ours -0.8549 gnubg -0.8555 (se 0.0037, 0.0037)
+decision 3: gnubg 7.89 s for 3 x 1296; equity ours +0.2956 gnubg +0.2993 (se 0.0056, 0.0055)
+decision 4: gnubg 3.84 s for 3 x 1296; equity ours +0.1797 gnubg +0.1786 (se 0.0035, 0.0037)
+decision 5: gnubg 4.84 s for 3 x 1296; equity ours +0.8850 gnubg +0.8847 (se 0.0038, 0.0038)
+decision 6: gnubg 5.14 s for 3 x 1296; equity ours +0.9533 gnubg +0.9495 (se 0.0029, 0.0031)
+decision 7: gnubg 12.35 s for 3 x 1296; equity ours +0.7389 gnubg +0.7369 (se 0.0055, 0.0056)
+decision 8: gnubg 9.69 s for 3 x 1296; equity ours +0.7569 gnubg +0.7538 (se 0.0044, 0.0045)
+settings: {'out': 'rollouts/out/bench1/ro_tN_full.json', 'decisions': 8, 'trials': 1296, 'truncate': 0, 'threads': 10, 'seed': 7, 'mode': 'exact', 'batch': 16}
+rollouts: 24
+gnubg_trials_per_second: 582.1504954665999
+ours_trials_per_second: 567.0737256685654
+speedup: 0.9741015941488631
+ours_evaluations_per_second: 6638508.2413595375
+ours_evaluations_per_trial: 11706.605227623457
+z_all: {'n': 144, 'mean': -0.13535637557676358, 'sd': 1.5700739426488692, 'beyond_2': 9, 'beyond_3': 3, 'largest': 13.013045065621533}
+z_equity: {'n': 24, 'mean': -0.08165635427370446, 'sd': 1.060656422572918, 'beyond_2': 2, 'largest': 2.42829797975004}
+mean_abs_equity_difference: 0.005038005838456835
+median_se_equity: {'ours': 0.0037443814552790416, 'gnubg': 0.0037349999999999996}

@@ -1,0 +1,21 @@
+CPU 1 threads 1.0 M/s
+CPU 2 threads 1.6 M/s
+CPU 4 threads 3.1 M/s
+CPU 6 threads 4.5 M/s
+CPU 8 threads 5.9 M/s
+CPU 10 threads 5.1 M/s
+GPU 1 threads 20.5 M/s
+GPU 2 threads 29.1 M/s
+GPU 4 threads 53.7 M/s
+GPU 6 threads 54.8 M/s
+GPU 8 threads 56.2 M/s
+GPU 10 threads 65.5 M/s
+the same bits: True
+truncate 10, CPU, 16 trials a thread: 1251 trials/s, 5.4 M evaluated/s, equity 0.075323570
+truncate 10, GPU, 16 trials a thread: 4436 trials/s, 19.2 M evaluated/s, equity 0.075323570
+truncate 10, GPU, 64 trials a thread: 4126 trials/s, 17.1 M evaluated/s, equity 0.075323570
+truncate 10, GPU, 256 trials a thread: 4058 trials/s, 16.4 M evaluated/s, equity 0.075323570
+truncate 0, CPU, 16 trials a thread: 304 trials/s, 5.7 M evaluated/s, equity 0.077297371
+truncate 0, GPU, 16 trials a thread: 1189 trials/s, 22.4 M evaluated/s, equity 0.077297371
+truncate 0, GPU, 64 trials a thread: 913 trials/s, 17.1 M evaluated/s, equity 0.077297371
+truncate 0, GPU, 256 trials a thread: 886 trials/s, 16.3 M evaluated/s, equity 0.077297371

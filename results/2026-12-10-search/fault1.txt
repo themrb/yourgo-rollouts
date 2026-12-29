@@ -1,0 +1,1 @@
+fault 1, the next chequer may not come from the 24 point: {'number': 17255, 'plays': 13073, 'scores': 23705, 'kept': 29005, 'chosen': 26951, 'chances': 6288} of 258048

@@ -1,0 +1,11 @@
+fault 0, bearing off: the rearmost chequer may not use a larger number: {'number': 1707, 'plays': 20197, 'scores': 0, 'kept': 1707, 'chosen': 20677, 'chances': 16714} of 258048
+fault 2, the rule that the larger number must be played dropped: {'number': 337, 'plays': 0, 'scores': 0, 'kept': 337, 'chosen': 75, 'chances': 75} of 258048
+fault 3, a hit blot not put back when a play is taken back: {'number': 52751, 'plays': 40571, 'scores': 71899, 'kept': 77115, 'chosen': 48106, 'chances': 47847} of 258048
+fault 4, repeats not removed: {'number': 110526, 'plays': 0, 'scores': 62956, 'kept': 110502, 'chosen': 30628, 'chances': 1655} of 258048
+fault 5, the two dice the other way round first (the order of the plays): {'number': 0, 'plays': 93742, 'scores': 67696, 'kept': 67624, 'chosen': 77781, 'chances': 0} of 258048
+fault 6, pruning keeps one play fewer: {'number': 0, 'plays': 0, 'scores': 0, 'kept': 100308, 'chosen': 384, 'chances': 370} of 258048
+fault 7, pruning net: the opponent's fourth chequer counted wrong: {'number': 0, 'plays': 0, 'scores': 97460, 'kept': 82133, 'chosen': 6549, 'chances': 6548} of 258048
+fault 8, the equity added up in plain C's order: {'number': 0, 'plays': 0, 'scores': 99109, 'kept': 1, 'chosen': 0, 'chances': 0} of 258048
+fault 9, a race's certain gammon: {'number': 0, 'plays': 0, 'scores': 6, 'kept': 6, 'chosen': 6, 'chances': 15} of 258048
+missed: [1]
+exit 1

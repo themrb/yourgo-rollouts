@@ -1,0 +1,3 @@
+0-ply play, Normal filter: 7989 positions, another play in 0, of which ties to the last bit 0; GPU 0.02 s, gnubg 0.2 s
+1-ply play, Normal filter: 2994 positions, another play in 3, of which ties to the last bit 3; GPU 0.06 s, gnubg 3.3 s
+2-ply play, Normal filter: 1997 positions, another play in 1, of which ties to the last bit 1; GPU 0.33 s, gnubg 20.0 s

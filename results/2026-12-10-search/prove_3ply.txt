@@ -1,0 +1,7 @@
+class  0:      1 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  6:      1 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  8:      3 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class  9:      1 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+class 10:     54 positions, GPU differs from gnubg 0, GPU from our CPU 0, largest 0.0e+00
+60 positions at 3-ply cubeless: 0 differ from gnubg (GPU 0.89 s)
+exit 0

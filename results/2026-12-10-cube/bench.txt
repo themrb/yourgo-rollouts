@@ -1,0 +1,8 @@
+contact, 2-ply: GPU 14950 a second, ten gnubgs 1099.6 (3114 positions, 2.8 s): 13.6 times; one position alone on the card 1.1 ms
+contact, 3-ply: GPU 1055 a second, ten gnubgs 66.1 (700 positions, 10.6 s): 15.9 times; one position alone on the card 2.6 ms
+contact, 4-ply: GPU 53 a second, ten gnubgs 4.2 (80 positions, 18.9 s): 12.4 times; one position alone on the card 19.9 ms
+every kind, 2-ply: GPU 14422 a second, ten gnubgs 1229.1 (3987 positions, 3.2 s): 11.7 times; one position alone on the card 1.1 ms
+every kind, 3-ply: GPU 1205 a second, ten gnubgs 91.0 (700 positions, 7.7 s): 13.2 times; one position alone on the card 2.1 ms
+every kind, 4-ply: GPU 30 a second, ten gnubgs 4.0 (80 positions, 20.2 s): 7.5 times; one position alone on the card 18.2 ms
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 7 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

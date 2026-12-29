@@ -1,0 +1,4 @@
+gnubg, decision 101: 2 plays x 1296 games, 10 threads: 125.6 s, CPU 772 s
+gnubg, decision 105: 2 plays x 1296 games, 10 threads: 214.2 s, CPU 2082 s
+gnubg, decision 110: 2 plays x 1296 games, 10 threads: 37.4 s, CPU 366 s
+gnubg, decision 119: 2 plays x 1296 games, 10 threads: 160.7 s, CPU 1575 s

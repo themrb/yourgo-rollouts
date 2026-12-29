@@ -1,0 +1,10 @@
+movegen    longest    2.47 ms, mean 0.786 ms, 16378 launches
+prune      longest    1.01 ms, mean 0.170 ms, 10481 launches
+keep       longest    2.16 ms, mean 0.411 ms, 11053 launches
+encode     longest    0.71 ms, mean 0.126 ms, 57642 launches
+net        longest    0.82 ms, mean 0.207 ms, 57642 launches
+finish     longest    2.38 ms, mean 0.086 ms, 11880 launches
+choosec    longest    3.04 ms, mean 0.347 ms, 11053 launches
+leaves     longest    0.55 ms, mean 0.024 ms, 11053 launches
+add        longest    0.40 ms, mean 0.018 ms, 9835 launches
+flat       longest    0.23 ms, mean 0.016 ms, 827 launches
