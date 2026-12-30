@@ -1,17 +1,14 @@
-"""throughput.py [OUT.json] : positions evaluated per second, ours against gnubg's, on this machine.
+"""throughput.py [OUT.json] : positions evaluated per second, ours against gnubg's. Best of 3 runs.
 
 Run it on an otherwise idle machine:  JOB_THREADS=10 python bench/throughput.py out.json
-Threads used for the many-thread figures: $JOB_THREADS else 1.
+$JOB_THREADS: threads for the many-thread figures, 1 if not set.
 
-Measured:
-  ours, one thread: the whole 0-ply evaluation (classify, encode, net, corrections) on generated game positions and on
-    gnubg-calibrate-style boards, in the exact mode (gnubg's sums) and with fused multiply-add; the split by stage;
-    encoding alone; the contact net alone (sparse exact, sparse FMA, dense as a GPU would compute it)
+  ours, one thread: the whole 0-ply evaluation on generated game positions and on gnubg-calibrate-style boards, exact
+    (gnubg's sums) and with fused multiply-add; the split by stage; encoding alone; the contact net alone (sparse exact,
+    sparse FMA, dense as a GPU would compute it)
   ours, many threads: the whole evaluation
-  gnubg, one and many threads: its own `calibrate` command (native C loop over 0-ply evaluations of scattered boards,
-    evaluation cache in use as in real work); and, one thread, gnubg.evaluate called from Python on the game positions,
-    less the cost of the call itself (a second pass, all cache hits)
-Every figure is the best of 3 runs."""
+  gnubg, one and many threads: its own `calibrate` command (0-ply evaluations of scattered boards, evaluation cache on);
+    and, one thread, gnubg.evaluate from Python on the game positions, less the cost of the call"""
 import sys, os, time, json, re, ctypes, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yg

@@ -1,9 +1,7 @@
 """equiv_play.py [N] [SEED] : 0-ply play selection, ours against gnubg's, on N generated positions with random rolls.
 
-For each position and roll: gnubg.find_best_moves at 0-ply cubeless gives every legal play with its equity; ours is
-yg_moves + yg_eval + the cubeless equity. Compared: the number of plays, the equities as multisets (to 0.0000005: the equity is a sum of the chances, and gnubg's -ffast-math build
-adds them in another order than plain C does), and
-that the position after gnubg's best play is the position after ours. Exit status 1 on any difference."""
+Compared: the number of plays, their equities (to 0.0000005: gnubg's build adds the chances in another order), and the
+position after the best play. Exit status 1 on any difference."""
 import sys, os, struct, random
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bench"))
 import yg, gnubg

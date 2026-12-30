@@ -1,10 +1,9 @@
 """bench_kernel.py OUT.json [--plain] : positions a second of the GPU kernel (inputs and net together), generated game
-positions of every kind, by batch size. Four figures, each the median of several runs:
+positions of every kind, by batch size. Medians of several runs:
   card      keys already on the card, the two kernels only
-  latency   one batch at a time: keys copied in, kernels, outputs copied back, wait
-  through   two batches in flight, so a copy overlaps the other's kernels (what a busy search would see)
-  whole     from boards as gnubg holds them, one CPU thread: pack, latency, then the bearoff lookups and race corrections
-"""
+  latency   one batch at a time: keys in, kernels, outputs back
+  through   two batches in flight
+  whole     from boards as gnubg holds them, one CPU thread: pack, latency, then the bearoff lookups and race corrections"""
 import ctypes, json, os, statistics, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path[:0] = [os.path.join(ROOT, "bench"), HERE]

@@ -1,4 +1,4 @@
-"""estimate_rollout.py gpu|gnubg SEEDS... [--trials 1296] [--threads 10] : what one rollout of two plays would cost, for step 4 of DESIGN.md 16. The decisions are generated ones (results/2026-12-10-depth/SEED.json).
+"""estimate_rollout.py gpu|gnubg SEEDS... [--trials 1296] [--threads 10] : what a rollout of two plays would cost, estimated before the loop was written (DESIGN.md 16.6). SEEDS: results/2026-12-10-depth/SEED.json.
 gpu: plays the games' own work on the card (2-ply cube decision, 21 rolls of luck at 1-ply, 2-ply play; money, to the two-sided database) and times it. NOT a rollout: it adds nothing up and reports no equity.
 gnubg: gnubg's own rollout of the same two plays, timed."""
 import ctypes, json, os, random, sys, time

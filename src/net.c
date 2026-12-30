@@ -258,8 +258,8 @@ yg_net_batch(int n, const float *in, int count, float (*out)[5], int mode)
             net_one(nn, in + (size_t) p * nn->cInput, out[p], 0);
 }
 
-/* The dense product: every input times every weight, no skipping of zeros, fused multiply-add. What a
- * GPU's matrix multiply computes; here to time it on the CPU. Answers differ from gnubg's in the last bits. */
+/* Every input times every weight, fused multiply-add, as a GPU's matrix multiply does it; here to time it on the CPU.
+ * Answers differ from gnubg's in the last bits. */
 void
 yg_net_dense(int n, const float *in, int count, float (*out)[5])
 {

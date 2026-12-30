@@ -1,9 +1,9 @@
-"""build_kernel.py OUT.cubin [--plain] [--old NEW ...] : compile gpu/kernel.cu for the RTX 3080 (sm_86) with NVRTC.
+"""build_kernel.py OUT.cubin [--plain] [--sub OLD NEW ...] : compile gpu/kernel.cu for the RTX 30 series (sm_86) with NVRTC.
 
-gnubg's CalculateHalfInputs() is taken from src/gnubg/halfinputs.inc and put in with four mechanical changes: the
-functions become GPU functions, the boards bytes, the tables GPU memory, and each division by a constant a
-multiplication by its rounded reciprocal (what gcc's -ffast-math makes of it in the reference build; proved input by
-input by gpu/prove.py). --sub OLD NEW replaces one piece of the finished source (a planted fault; OLD must occur once).
+gnubg's CalculateHalfInputs() is taken from src/gnubg/halfinputs.inc with four mechanical changes: GPU functions, boards in
+bytes, tables in GPU memory, and each division by a constant a multiplication by its rounded reciprocal, as gcc's -ffast-math
+makes it in the reference build.
+--sub replaces one piece of the finished source (a planted fault; OLD must occur once).
 --plain: a true sigmoid, for a timing comparison only (not gnubg's numbers)."""
 import argparse, ctypes, glob, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)

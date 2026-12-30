@@ -170,8 +170,8 @@ PositionIndex(unsigned int g, const unsigned int anBoard[6])
     return (unsigned short) PositionF(fBits, 15, g);
 }
 
-/* ---- bearoff databases: gnubg's bearoff.c is compiled whole and unchanged as its own file
- * (src/gnubg/bearoff.c), as it is in gnubg, so that its sums come out the same ---- */
+/* ---- bearoff databases: gnubg's bearoff.c is compiled as its own file, as it is in gnubg, so that its sums
+ * come out the same ---- */
 #include "gnubg/bearoff.h"
 bearoffcontext *pbc1;
 static bearoffcontext *pbc2, *pbcOS, *pbcTS;

@@ -1,10 +1,8 @@
-"""make_wheel.py [OUTDIR] : a wheel of what a rollout needs at run time (default OUTDIR: dist/ here), and the sha256 of each file in it, for a program that wants to pin them.
+"""make_wheel.py [OUTDIR] : a wheel of what a rollout needs at run time (default OUTDIR: dist/ here). Prints the sha256 of each file in it, for a program that wants to pin them.
 
-Run it with .venv-gpu/bin/python (gpu/setup.sh). It builds libyg.so and the GPU kernel afresh from this source in a temporary folder, never from build/, and puts in what a rollout needs at run time,
-in the folders it has here (roll.py and yg.py find each other and the two built files by them):
+Run it with .venv-gpu/bin/python (gpu/setup.sh). It builds libyg.so and the GPU kernel afresh in a temporary folder and packs, in the folders they have here (they find each other by them):
   yourgo_rollouts/{gpu/roll.py, gpu/cube_tables.py, bench/yg.py, build/libyg.so, build/yg_gpu.cubin}
-Not the kernel compiler (NVRTC) nor gnubg: the Python it is installed in must have the gnubg it was proved against. The same source gives the same bytes. VERSION goes up with any change to those files.
-The licences go with it (COPYING, LICENSE, LICENSE.SFMT)."""
+gnubg is not in it: the Python it is installed in must have the gnubg it was proved against. The same source gives the same bytes. VERSION goes up with any change to those files."""
 import base64, hashlib, os, subprocess, sys, tempfile, zipfile
 VERSION = "0.1.0"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

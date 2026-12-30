@@ -85,8 +85,7 @@ swapped(yg_board dst, const yg_board src)
 }
 
 /* A thread's table of positions it has evaluated: the first two plays of a rollout reach the same
- * positions in many trials (every trial starts from one position, and the first rolls are dealt from a list
- * of 36), so their candidates need evaluating once. Exact: an entry answers only for its own position. */
+ * positions in many trials. Exact: an entry answers only for its own position. */
 #define CACHE_BITS 15
 typedef struct { uint32_t key[7]; uint32_t used; float out[5]; } centry;   /* used 2: asked for in this step, out[0] holds where */
 

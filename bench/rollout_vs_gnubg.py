@@ -1,17 +1,14 @@
 """rollout_vs_gnubg.py OUT.json [--decisions K] [--trials N] [--truncate T] [--threads X] [--seed S] [--mode exact|fma]
 
-The same cubeless 0-ply rollouts by gnubg and by this engine, timed and compared.
+The same cubeless 0-ply rollouts by gnubg and by this engine, timed and compared (DESIGN.md 4.3).
 
-K generated contact positions, each with a random roll. gnubg (the installed module, in this process) analyses the
-play at 0-ply and rolls out its three best plays: `analyse rollout move 1 2 3`, cubeless, 0-ply play, variance
-reduction on, quasi-random dice, N trials each, truncated after T plies (0: played to the bearoff databases), with X
-threads. This engine then rolls out the same three positions with the same settings and X threads (each with its own
-seed; gnubg uses one seed for the three). gnubg's seconds are those of the rollout command alone.
+K generated contact positions, each with a random roll. gnubg (the installed module, in this process) rolls out its three
+best 0-ply plays: cubeless, variance reduction, quasi-random dice, N trials each, truncated after T plies (0: played to the
+bearoff databases), X threads. This engine rolls out the same three with the same settings, each with its own seed (gnubg
+uses one seed for the three). gnubg's seconds are those of the rollout command alone.
 
-Reported: trials per second for each; for every rolled-out position and each of the six numbers (five chances and
-the cubeless equity) the difference in joint standard errors, z = (ours - gnubg's) / sqrt(se_ours^2 + se_gnubg^2).
-If the two engines estimate the same thing, the z are spread like a standard normal: mean 0, standard deviation 1,
-about 5 in 100 beyond 2."""
+Reported: trials per second for each, and for every position and each of six numbers (five chances and the cubeless
+equity) z = (ours - gnubg's) / sqrt(se_ours^2 + se_gnubg^2)."""
 import sys, os, re, time, json, argparse, random, statistics, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("--decisions", type=int, default=12)

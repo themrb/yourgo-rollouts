@@ -1,10 +1,9 @@
 """equiv_eval.py [N] [SEED] : our 0-ply cubeless evaluation against gnubg's, bit for bit, on N generated positions.
 
-The oracle is the installed gnubg Python module (gnubg.evaluate at 0-ply, cubeless, and gnubg.classify). Positions
-come from yg_gen_positions: games from the start by 0-ply choice with 0, 10 and 40 in 100 plays random, plus
-gnubg-calibrate-style scattered boards. Prints, per class: positions, class disagreements, positions with any output
-whose bits differ, the largest difference. Exit status 1 if anything differs in the exact mode.
-Also reports how far the fused-multiply-add mode sits from gnubg (it is not expected to be identical)."""
+gnubg is the installed Python module. Positions: games from the start by 0-ply choice with 0, 10 and 40 in 100 plays
+random, plus gnubg-calibrate-style scattered boards. Prints, per class: positions, class disagreements, positions with any
+output whose bits differ, the largest difference; and how far the fused-multiply-add mode is from gnubg (not expected to
+be identical). Exit status 1 if anything differs in the exact mode."""
 import sys, os, struct, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bench"))
 import yg, gnubg

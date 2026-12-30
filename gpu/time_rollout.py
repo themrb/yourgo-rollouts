@@ -1,5 +1,6 @@
-"""time_rollout.py gnubg|gpu|launches DIR [--streams N] : complete rollouts timed (DESIGN.md 17): generated decisions (results/2026-12-10-depth), money and at 2-3 in a match to 7; 1,296 games of two plays with no stop rule, and with the site's. gnubg: its own command on ten threads, its CPU share
-noted, its numbers kept. gpu: the same plays with the same seed, so the answers can be compared too. launches: the longest single launch of each kernel."""
+"""time_rollout.py gnubg|gpu|launches DIR [--streams N] : complete rollouts timed (DESIGN.md 17.6): generated decisions (results/2026-12-10-depth), money and at 2-3 in a match to 7;
+two plays of 1,296 games each, with and without a stop rule. gnubg: its own command on ten threads. gpu: the same plays with the same seed, so the answers can be compared too.
+launches: the longest single launch of each kernel."""
 import ctypes, json, os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path[:0] = [HERE, ROOT + "/bench"]
 mode, DIR = sys.argv[1], os.path.abspath(sys.argv[2]); SEED = 4242; JOBS = [(d, "money", 0) for d in (101, 105, 110, 119)] + [(d, "match", 0) for d in (101, 105, 119)] + [(d, "money", 1) for d in (101, 105, 110, 119)]

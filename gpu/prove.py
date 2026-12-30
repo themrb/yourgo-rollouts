@@ -1,8 +1,7 @@
 """prove.py [N] [SEED] [--faults] : the GPU kernel against the CPU evaluator, bit for bit, on the N positions of
-tests/equiv_eval.py (same generator, same seeds). Two comparisons: every one of the 250 (race: 214) inputs, and the five
-outputs after everything (bearoff lookups and corrections included). The CPU evaluator is itself the reference gnubg's
-bit for bit (tests/equiv_eval.py). --faults: instead, plants one-token faults in the kernel one at a time and says
-which comparison catches each. Exit status 1 if anything differs (or a fault is missed)."""
+tests/equiv_eval.py: every one of the 250 (race: 214) inputs, and the five outputs, bearoff lookups and corrections included.
+--faults: instead, plants one-token faults in the kernel one at a time and says which comparison catches each.
+Exit status 1 if anything differs (or a fault is missed)."""
 import ctypes, os, subprocess, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)

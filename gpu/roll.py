@@ -1,6 +1,6 @@
-"""roll.py : the rollout loop's Python side (DESIGN.md 17): a decision rolled out as the site's "rollout by hand" does, its statistics and stop rule. Needs a Python that imports gnubg (for the cube's tables).
-  R = Roller(streams=2); R.plays(board, cube, plays) or R.double(board, cube)
-board: gnubg's, the side on roll second; cube: cube_tables.cube(); plays: the positions after each play as gnubg holds them (the side that played second)."""
+"""roll.py : rollouts of a decision on the card (DESIGN.md 17), with their statistics and stop rule. Needs a Python that imports gnubg.
+  R = Roller(streams=2); R.plays(boards, cube) or R.double(board, cube)
+board: gnubg's, the side on roll second; cube: cube_tables.cube(); boards: the positions after each play as gnubg holds them (the side that played second)."""
 import ctypes, math, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path[:0] = [p for p in (HERE, ROOT + "/bench") if p not in sys.path]
 import yg, cube_tables as ct

@@ -1,6 +1,6 @@
 """batch_sweep.py [OUT.json] : this engine's cubeless 0-ply rollout (variance reduction, truncated at 10 plies) from
 the opening position after 31: 8/5 6/5, at several lock-step batch sizes, exact and FMA sums, 1 thread and $JOB_THREADS;
-and the same played to the end; once without the table of evaluated positions. Trials per second and evaluations per second. SWEEP=short: batch 16 only. Run through `job run`."""
+and the same played to the end; once without the table of evaluated positions. Trials and evaluations per second. SWEEP=short: batch 16 only."""
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yg

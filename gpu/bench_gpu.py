@@ -1,23 +1,18 @@
-"""bench_gpu.py [OUT.json] [--cpu] : is the GPU usable, and if so how many positions per second does gnubg's contact
-net do on it, fed from this machine's CPU?
+"""bench_gpu.py [OUT.json] [--cpu] : how many positions per second gnubg's contact net does on the GPU through PyTorch,
+fed from this machine's CPU. (The hand-written kernel, gpu/kernel.cu, is timed by bench_kernel.py.)
 
-Needs a Python with torch and numpy (gpu/setup.sh makes one in .venv-gpu) and build/libyg.so. Data files: set YG_DATA
-to the folder with gnubg.wd, gnubg_os0.bd, gnubg_ts0.bd (it must be set).
-
-It first says whether CUDA works. On 2026-12-09 `nvidia-smi` failed here ("Driver/library version mismatch": kernel
-module 595.99, user library 595.112) but CUDA through this torch worked all the same, so the figures in DESIGN.md
-were measured that day without a reboot. With --cpu the same code runs on the CPU, which checks the arithmetic and
+Needs a Python with torch and numpy, build/libyg.so, and YG_DATA set to the folder with gnubg.wd, gnubg_os0.bd and
+gnubg_ts0.bd. It first says whether CUDA works. With --cpu the same code runs on the CPU: that checks the arithmetic and
 says nothing about speed.
 
 Measured, for batches of 256 to 262,144 contact positions:
   layout 1   the CPU encodes all 250 inputs (1,000 bytes a position); the GPU does the net.
   layout 2a  the CPU sends the board (50 bytes) and the 50 hand-built inputs (200 bytes); the GPU makes the 200
-             per-point inputs by table lookup, then the net. (Layout 2 proper, the hand-built inputs on the GPU too,
-             is gpu/kernel.cu: see DESIGN.md 14.)
-  each with gnubg's table sigmoid (gather from the 101-entry table) and with a true sigmoid;
-  each as: transfer in + compute + transfer out (what a rollout would see), and compute alone (inputs already there).
-Also: the largest difference of each variant's outputs from this engine's exact (gnubg-identical) net outputs, and the
-CPU-side rates that would feed the GPU (encode only, per thread and on all threads of this process's allowance)."""
+             per-point inputs by table lookup, then the net.
+  each with gnubg's table sigmoid and with a true sigmoid;
+  each as: transfer in + compute + transfer out (what a rollout would see), and compute alone.
+Also: the largest difference of each variant's outputs from this engine's exact net outputs, and the rate at which the CPU
+encodes, per thread and on all threads."""
 import sys, os, time, json, ctypes, struct
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "bench"))

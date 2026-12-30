@@ -1,9 +1,9 @@
-"""one.py SEED OUTDIR [TRIALS] : one close decision for "is 5-ply nearer a long rollout than 4-ply?" (DESIGN.md 15).
+"""one.py SEED OUTDIR [TRIALS] : one close decision for "is 5-ply nearer a long rollout than 4-ply?" (DESIGN.md 15.2).
 A money game (Jacoby, centred cube) played from the start by gnubg's 0-ply choice; at a random turn (4 to 34) with contact, a
-roll whose two best plays by 3-ply are within 0.03, neither side near a double and a pass (equity within 0.7) (so neither 4-ply nor 5-ply picks the decision). Those two
-plays at 3, 4 and 5 plies (cubeful, with pruning), then rolled out: cubeful, variance reduction, 2-ply play and cube, to the
-bearoff databases, the same seed for both plays. Seeds that give no such decision are passed over for the next of their own
-sequence. One thread. Writes OUTDIR/SEED.json."""
+roll whose two best plays by 3-ply are within 0.03, equity within 0.7 (not near a double and a pass). Those two plays at 3, 4
+and 5 plies (cubeful, with pruning), then rolled out: cubeful, variance reduction, 2-ply play and cube, to the bearoff
+databases, the same seed for both. A seed that gives no such decision goes on to the next of its own sequence.
+One thread. Writes OUTDIR/SEED.json."""
 import json, os, random, re, sys, tempfile, time
 seed, outdir, trials = int(sys.argv[1]), os.path.abspath(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 1296
 if os.path.exists(f"{outdir}/{seed}.json"): sys.exit(0)
